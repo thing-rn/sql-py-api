@@ -1,0 +1,7 @@
+# Read the SQL Server terms before setting this to Y:
+# https://learn.microsoft.com/en-us/sql/linux/install-upgrade/quickstart-install-docker?view=sql-server-ver16
+ACCEPT_EULA=
+
+# Replace with a unique password (at least 8 characters, with upper/lowercase,
+# a number, and a symbol). Avoid '$' to prevent Compose interpolation issues.
+MSSQL_SA_PASSWORD=ChangeThis_123!
